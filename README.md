@@ -16,7 +16,7 @@ Support for *Activity-Based Simulation* (or BPMN-style simulation) is forthcomin
 Elevators are socio-technical systems that react to events like human users pushing a floor button or arriving at a certain floor.
 
 <dl>
-  <dt>Model: `elevator1.sysml` / Scenario(s): `elevator1-scen1.sysml`</dt>
+  <dt>Model: <code>elevator1.sysml</code> / Scenario(s): <code>elevator1-scen1.sysml</code></dt>
   <dd>In this simple case of an elevator serving only transports from floor 1 to floor 2, its operation can be modeled 
     in the form of a *case-based process* model expressed as a composite action type definition *goUpAndDown*. In such a
     case, events and actions can be sequenced with the help of (possibly conditional) succession declarations.</dd>
@@ -35,7 +35,7 @@ However, since a conditional succession is currently not supported in the contex
 succession declaration annotated by @SuccessionCondition is used instead.
 
 <dl>
-  <dt>Library: `basic-queuing-systems.sysml` / Scenario(s): `single-server-scen1.sysml`</dt>
+  <dt>Library: <code>basic-queuing-systems.sysml</code> / Scenario(s): <code>single-server-scen1.sysml</code></dt>
   <dd>This library package contains three generic queuing system models: (1) Single-Server Queuing System,
     (2) Tandem Server Queuing System, (3) Single-Queue Two-Server Queuing System.</dd>
 </dl>
