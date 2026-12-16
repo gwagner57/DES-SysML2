@@ -18,7 +18,7 @@ Elevators are socio-technical systems that react to events like human users push
 <dl>
   <dt>Model: <code>elevator1.sysml</code> / Scenario(s): <code>elevator1-scen1.sysml</code></dt>
   <dd>In this simple case of an elevator serving only transports from floor 1 to floor 2, its operation can be modeled 
-    in the form of a *case-based process* model expressed as a composite action type definition *goUpAndDown*. In such a
+    in the form of a <em>case-based process</em> model expressed as a composite action type definition <em>goUpAndDown</em>. In such a
     case, events and actions can be sequenced with the help of (possibly conditional) succession declarations.</dd>
 </dl>
 
