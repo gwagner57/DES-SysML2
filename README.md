@@ -43,3 +43,7 @@ succession declaration annotated by @SuccessionCondition is used instead.
 ### 3 Processing Networks
 
 Under construction
+
+## References
+
+[1] https://github.com/MJP-Sys/SysML4DES
