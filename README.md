@@ -1,11 +1,11 @@
 # DES-SysML2
-SysML v2 libraries for Discrete Event Simulation (DES) modeling and SysML v2 example models.
+SysML v2 libraries for [Discrete Event Simulation (DES)](https://sim4edu.com/explain/what-is-discrete-event-simulation) modeling and SysML v2 example models.
 
 ## Libraries
 
 ### The DES Library
 
-Currently, this library supports *Event-Based Simulation* as defined by Event Graphs.
+Currently, this library supports *Event-Based Simulation* as defined by [Event Graphs](https://sim4edu.com/explain/what-are-event-graphs).
 
 Support for *Activity-Based Simulation* (or BPMN-style simulation) is forthcoming.
 
